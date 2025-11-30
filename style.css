@@ -1,0 +1,66 @@
+/* CSSコード */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    background-color: #f7f7f7;
+    color: #333;
+}
+h2 {
+    color: #007bff;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #e9ecef;
+    color: #495057;
+    font-weight: bold;
+}
+.date {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #212529;
+    display: block;
+    margin-bottom: 5px;
+}
+.day-sun {
+    background-color: #ffebeb;
+    color: #dc3545; /* 日曜日の色 */
+}
+.day-mon { background-color: #f8f9fa; }
+.day-tue { background-color: #f1f3f5; }
+.day-wed { background-color: #e9ecef; }
+.day-thu { background-color: #e9ecef; }
+.day-fri { background-color: #f8f9fa; }
+.day-sat {
+    background-color: #e6f7ff;
+    color: #007bff; /* 土曜日の色 */
+}
+.holiday {
+    background-color: #dee2e6;
+    color: #6c757d;
+    font-style: italic;
+}
+.exam-class {
+    color: #28a745; /* 緑 */
+    font-weight: 500;
+}
+.zemi {
+    color: #ffc107; /* 黄色/オレンジ */
+    font-weight: 500;
+}
+.special {
+    color: #dc3545; /* 赤 */
+    font-weight: bold;
+}
